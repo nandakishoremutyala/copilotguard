@@ -33,7 +33,7 @@
   },
   "scripts": {
     "build": "tsc -b",
-    "dev": "ts-node src/extension.ts",
+    "dev": "pnpm run build && node dev.js",
     "test": "echo \"No tests for vscode-extension\"",
     "package": "vsce package --no-dependencies"
   },

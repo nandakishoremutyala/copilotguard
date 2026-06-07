@@ -39,17 +39,19 @@ Start the API server in one terminal:
 pnpm --filter @copilotguard/api-server dev
 ```
 
-Start the VS Code extension in another terminal or use the built-in VS Code debugger:
+Start the VS Code extension development host in another terminal or use the built-in VS Code debugger:
 
 ```bash
 pnpm --filter @copilotguard/vscode-extension dev
 ```
 
-Then open the extension development host in VS Code and use the commands:
+This script builds the extension and launches VS Code in extension development mode. The extension will load under the CopilotGuard commands in the command palette.
 
-- `CopilotGuard: Analyze Prompt`
-- `CopilotGuard: Analyze Context`
+Then use the unified dashboard UI via:
+
 - `CopilotGuard: Open Dashboard`
+
+From the dashboard you can enter a prompt, run prompt analysis, and run workspace context analysis in one place. `CopilotGuard: Analyze Prompt` and `CopilotGuard: Analyze Context` also open the dashboard with the relevant focus.
 
 ## Test
 

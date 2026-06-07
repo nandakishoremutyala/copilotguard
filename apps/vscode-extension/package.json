@@ -1,0 +1,50 @@
+{
+  "name": "@copilotguard/vscode-extension",
+  "displayName": "CopilotGuard",
+  "description": "Reduce AI token usage and improve prompt quality for GitHub Copilot, Claude Code, Cursor, and other coding assistants",
+  "version": "0.1.0",
+  "publisher": "copilotguard-dev",
+  "license": "MIT",
+  "repository": "https://github.com/copilotguard/copilotguard",
+  "main": "lib/extension.js",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:copilotguard.analyzePrompt",
+    "onCommand:copilotguard.analyzeContext",
+    "onCommand:copilotguard.openDashboard"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotguard.analyzePrompt",
+        "title": "CopilotGuard: Analyze Prompt"
+      },
+      {
+        "command": "copilotguard.analyzeContext",
+        "title": "CopilotGuard: Analyze Context"
+      },
+      {
+        "command": "copilotguard.openDashboard",
+        "title": "CopilotGuard: Open Dashboard"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "ts-node src/extension.ts",
+    "test": "echo \"No tests for vscode-extension\"",
+    "package": "vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "@copilotguard/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.0.0",
+    "vitest": "^1.0.0",
+    "vsce": "^2.0.0"
+  }
+}

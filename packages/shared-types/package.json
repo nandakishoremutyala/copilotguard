@@ -1,0 +1,13 @@
+{
+  "name": "@copilotguard/shared-types",
+  "version": "0.1.0",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "test": "echo \"No tests for shared-types\""
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}

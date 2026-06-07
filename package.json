@@ -1,0 +1,23 @@
+{
+  "name": "copilotguard",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -w -s run build:all",
+    "build:all": "pnpm -r --filter ./apps/api-server --filter ./apps/vscode-extension --filter ./packages/prompt-engine --filter ./packages/context-engine --filter ./packages/shared-types run build",
+    "dev:api": "pnpm --filter @copilotguard/api-server dev",
+    "dev:extension": "pnpm --filter @copilotguard/vscode-extension dev",
+    "test": "pnpm -w -s run test:all",
+    "test:all": "pnpm -r --filter ./apps/api-server --filter ./apps/vscode-extension --filter ./packages/prompt-engine --filter ./packages/context-engine --filter ./packages/shared-types run test"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "pnpm": "^8.0.0",
+    "@types/lodash": "^4.14.192",
+    "@types/node": "^18.16.18"
+  }
+}

@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules/
+
+# Build output
+**/lib/
+**/*.js
+**/*.d.ts
+**/*.js.map
+
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+
+# pnpm store
+.pnpm-store
+
+# Temporary files
+*.tmp
+*.temp

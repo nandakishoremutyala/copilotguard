@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared-types" },
+    { "path": "./packages/prompt-engine" },
+    { "path": "./packages/context-engine" },
+    { "path": "./apps/api-server" },
+    { "path": "./apps/vscode-extension" }
+  ]
+}

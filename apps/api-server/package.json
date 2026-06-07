@@ -1,0 +1,22 @@
+{
+  "name": "@copilotguard/api-server",
+  "version": "0.1.0",
+  "main": "lib/server.js",
+  "types": "lib/server.d.ts",
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "ts-node-esm src/server.ts",
+    "start": "node lib/server.js",
+    "test": "echo \"No tests for api-server\""
+  },
+  "dependencies": {
+    "fastify": "^4.0.0",
+    "@copilotguard/prompt-engine": "workspace:*",
+    "@copilotguard/context-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "ts-node": "^10.0.0",
+    "vitest": "^1.0.0"
+  }
+}
